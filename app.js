@@ -85,8 +85,8 @@ const LESSONS = [
   {q:"ليه السعر الغلط خطر؟",o:["بيخلي المنتج رخيص","بيأثر على الإدراك والقدرة على المنافسة والربح","مش مهم","بيزود الترويج"],a:1,why:"السعر بيحدد الإدراك والربح والمنافسة — مش مجرد رقم."}]}
 ];
 
-const IMG = {code:"assets/code.webp",book:"assets/book.webp",history:"assets/history.webp",science:"assets/science.webp",hero:"assets/hero.webp",english:"assets/english.webp",chart:"assets/chart.webp",brain:"assets/brain.webp",business:"assets/business.webp",globe:"assets/globe.webp",eng:"assets/eng.webp",health:"assets/health.webp",arts:"assets/arts.webp"};
-const VID = {code:"assets/code.mp4",history:"assets/history.mp4",hero:"assets/hero.mp4",chart:"assets/chart.mp4",business:"assets/business.mp4"};
+const IMG = {code:"code.webp",book:"book.webp",history:"history.webp",science:"science.webp",hero:"hero.webp",english:"english.webp",chart:"chart.webp",brain:"brain.webp",business:"business.webp",globe:"globe.webp",eng:"eng.webp",health:"health.webp",arts:"arts.webp"};
+const VID = {code:"code.mp4",history:"history.mp4",hero:"hero.mp4",chart:"chart.mp4",business:"business.mp4"};
 const posterOf = l => l.poster || IMG[l.img] || IMG.hero;
 const keyOf = l => l.docId || l.id;
 

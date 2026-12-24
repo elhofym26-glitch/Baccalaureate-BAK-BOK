@@ -1,10 +1,10 @@
 /* BAK BOK service worker: التطبيق يفتح من غير إنترنت، وأي ملف جديد يظهر على طول */
-const CACHE = "bakbok-v3";
-const CORE = ["./", "index.html", "admin.html", "app.css", "js/app.js", "js/config.js", "js/data.js",
-  "js/social.js", "manifest.json", "icon-192.png", "icon-512.png",
-  "assets/code.webp", "assets/book.webp", "assets/history.webp", "assets/science.webp", "assets/hero.webp",
-  "assets/english.webp", "assets/chart.webp", "assets/brain.webp", "assets/business.webp",
-  "assets/eng.webp", "assets/health.webp", "assets/arts.webp"];
+const CACHE = "bakbok-v4";
+const CORE = ["./", "index.html", "admin.html", "app.css", "app.js", "config.js", "data.js",
+  "social.js", "manifest.json", "icon-192.png", "icon-512.png",
+  "code.webp", "book.webp", "history.webp", "science.webp", "hero.webp",
+  "english.webp", "chart.webp", "brain.webp", "business.webp",
+  "eng.webp", "health.webp", "arts.webp"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()).catch(()=>{}));
